@@ -1,0 +1,50 @@
+/* personelden.css */
+
+.p-about {
+  padding: 22px 0 50px;
+}
+
+.p-about__inner {
+  width: min(900px, 92%);
+  margin: 0 auto;
+}
+
+.p-aboutCard {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  padding: 26px;
+  box-shadow: var(--shadow);
+}
+
+.p-aboutTitle {
+  margin: 0;
+  font-weight: 950;
+  font-size: 26px;
+  letter-spacing: -0.6px;
+}
+
+.p-aboutText {
+  margin-top: 14px;
+  font-weight: 650;
+  line-height: 1.6;
+  color: #111827;
+}
+
+.p-aboutText + .p-aboutText {
+  margin-top: 12px;
+}
+
+.p-aboutHighlight {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: #f8fafc;
+  border: 1px dashed var(--line);
+  font-weight: 750;
+  color: #374151;
+}
+
+.p-aboutCta {
+  margin-top: 22px;
+}

@@ -1,0 +1,76 @@
+.p-smell{
+  padding:22px 0;
+}
+
+.p-smell__inner{
+  width:min(760px,92%);
+  margin:0 auto;
+}
+
+.p-smellCard{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:26px;
+  padding:22px;
+  box-shadow:var(--shadow);
+}
+
+.p-smellCard__title{
+  margin:0;
+  font-weight:950;
+  font-size:24px;
+  letter-spacing:-.6px;
+}
+
+.p-smellCard__desc{
+  margin-top:8px;
+  color:var(--muted);
+  font-weight:650;
+  line-height:1.45;
+}
+
+.p-smellForm{
+  margin-top:18px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+
+.p-radioRow{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.p-radio{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  padding:10px 12px;
+  border:1px solid var(--line);
+  border-radius:18px;
+  background:#fff;
+  font-weight:900;
+  cursor:pointer;
+}
+
+.p-radio input{
+  transform:scale(1.05);
+}
+
+.p-smellForm__btn{
+  margin-top:2px;
+  border:none;
+  border-radius:18px;
+  padding:12px 14px;
+  font-weight:950;
+  cursor:pointer;
+  background:var(--primary2);
+  color:#fff;
+}
+
+.p-smellForm__btn:disabled,
+.p-smellForm input:disabled{
+  opacity:.55;
+  cursor:not-allowed;
+}

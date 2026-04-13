@@ -1,0 +1,107 @@
+.p-newsHero{
+  margin-top:22px;
+}
+
+.p-newsHero__inner{
+  width:min(1200px,92%);
+  margin:0 auto;
+}
+
+/* slider dış kabuk – CTA ile birebir */
+.p-newsHero__slider{
+  position:relative;
+  border-radius:26px;   /* 🔥 aynı radius */
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  background:#000;
+}
+
+/* tek slide */
+.p-newsHero__slide{
+  min-height:320px;     /* masaüstü */
+  display:none;
+}
+
+.p-newsHero__slide.is-active{
+  display:block;
+}
+
+.p-newsHero__img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+/* içerik */
+.p-newsHero__content{
+  position:absolute;
+  left:0;
+  bottom:0;
+  padding:26px;        /* CTA padding ile uyumlu */
+  max-width:70%;
+  background:linear-gradient(
+    to top,
+    rgba(0,0,0,.65),
+    rgba(0,0,0,0)
+  );
+}
+
+.p-newsHero__tag{
+  display:inline-block;
+  background:#3b82f6;
+  color:#fff;
+  font-size:12px;
+  font-weight:900;
+  padding:4px 10px;
+  border-radius:999px;
+}
+
+.p-newsHero__title{
+  margin:8px 0 0;
+  font-size:26px;
+  font-weight:950;
+  line-height:1.15;
+}
+
+.p-newsHero__desc{
+  margin-top:6px;
+  font-size:14px;
+  opacity:.9;
+}
+
+/* noktalar */
+.p-newsHero__dots{
+  display:flex;
+  justify-content:center;
+  gap:8px;
+  margin-top:12px;
+}
+
+.p-newsHero__dot{
+  width:10px;
+  height:10px;
+  border-radius:50%;
+  background:#cbd5e1;
+  cursor:pointer;
+}
+
+.p-newsHero__dot.is-active{
+  background:#3b82f6;
+}
+
+/* mobil */
+@media(max-width:768px){
+  .p-newsHero__slide{
+    min-height:240px;
+  }
+
+  .p-newsHero__content{
+    max-width:100%;
+    padding:20px;
+  }
+
+  .p-newsHero__title{
+    font-size:20px;
+  }
+}

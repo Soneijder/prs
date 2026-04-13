@@ -1,0 +1,40 @@
+.p-smellCta{
+  padding:18px 0 0 0;
+}
+
+.p-smellCta__inner{
+  width:min(1100px,92%);
+  margin:0 auto;
+}
+
+.p-smellCta__box{
+  background: linear-gradient(135deg, #dc2626, #1d4ed8);
+  border-radius:26px;
+  padding:22px;
+  color:#fff;
+  box-shadow:var(--shadow);
+}
+
+.p-smellCta__title{
+  font-weight:950;
+  font-size:22px;
+  letter-spacing:-.4px;
+}
+
+.p-smellCta__desc{
+  margin-top:10px;
+  font-weight:650;
+  opacity:.95;
+  max-width:720px;
+  line-height:1.45;
+}
+
+.p-smellCta__btn{
+  display:inline-block;
+  margin-top:16px;
+  background:#fff;
+  color:#111827;
+  font-weight:950;
+  padding:12px 16px;
+  border-radius:999px;
+}

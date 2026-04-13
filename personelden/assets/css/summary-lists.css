@@ -1,0 +1,62 @@
+.p-sum{padding:18px 0 0 0}
+.p-sum__inner{width:min(1100px,92%);margin:0 auto}
+
+.p-sum__sub{
+  margin-top:-6px;
+  color:var(--muted);
+  font-weight:700;
+  font-size:13px;
+}
+
+.p-sum__grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+  margin-top:12px;
+}
+
+.p-sumBox{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:22px;
+  padding:16px;
+  box-shadow:var(--shadow);
+}
+
+.p-sumBox__title{
+  font-weight:900;
+  font-size:14px;
+  margin-bottom:12px;
+}
+
+.p-sumItem{
+  display:block;
+  padding:10px 0;
+  border-top:1px solid #f1f5f9;
+}
+
+.p-sumItem:first-of-type{border-top:none}
+
+.p-sumItem__main{
+  font-weight:800;
+  font-size:13px;
+  line-height:1.2;
+}
+
+.p-sumItem__meta{
+  margin-top:6px;
+  color:var(--muted);
+  font-weight:700;
+  font-size:12px;
+}
+
+.p-sumMore{
+  display:inline-block;
+  margin-top:10px;
+  font-weight:900;
+  color:var(--primary);
+}
+
+@media (max-width:1000px){
+  .p-sum__grid{grid-template-columns:1fr}
+}

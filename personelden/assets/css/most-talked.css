@@ -1,0 +1,99 @@
+.p-talked{
+  padding:18px 0 0 0;
+}
+
+.p-talked__inner{
+  width:min(1100px,92%);
+  margin:0 auto;
+}
+
+.p-talked__head{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:10px;
+}
+
+.p-talked__note{
+  color:var(--muted);
+  font-weight:700;
+  font-size:12px;
+}
+
+/* Slider alanı */
+.p-talked__row{
+  display:flex;
+  gap:12px;
+  overflow-x:auto;
+  overflow-y:hidden;
+  padding:12px 0 10px 0;
+
+  -webkit-overflow-scrolling: touch;
+
+  /* Scrollbar gizle */
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.p-talkCard__title{
+  margin-top:10px;      /* boşluk */
+  font-weight:900;      /* daha bold */
+  font-size:14px;
+  line-height:1.25;
+}
+
+
+.p-talked__row::-webkit-scrollbar{
+  display:none;
+}
+
+/* ✅ En yeni gönderiler kartına benzer konuşulan kartı */
+.p-talkCard{
+  min-width:260px;
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:14px;
+  box-shadow:var(--shadow);
+}
+
+.p-talkCard__top{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.p-talkCard__avatar{
+  width:36px;
+  height:36px;
+  border-radius:999px;
+  display:grid;
+  place-items:center;
+  background:#fef3c7; /* az farklı olsun */
+  font-weight:900;
+  color:#92400e;
+}
+
+.p-talkCard__meta{
+  flex:1;
+}
+
+.p-talkCard__author{
+  font-weight:900;
+  font-size:13px;
+}
+
+.p-talkCard__company{
+  font-size:12px;
+  color:var(--muted);
+  font-weight:700;
+}
+
+/* ✅ Yorum sayısı badge */
+.p-talkCard__badge{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:7px 10px;
+  border-radiu
+

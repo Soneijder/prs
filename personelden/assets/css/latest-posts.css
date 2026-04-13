@@ -1,0 +1,113 @@
+.p-latest{
+  padding:18px 0 0 0;
+}
+
+.p-latest__inner{
+  width:min(1100px,92%);
+  margin:0 auto;
+}
+
+.p-latest__head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+
+.p-latest__actions{
+  display:flex;
+  gap:8px;
+}
+
+.p-latest__arrow{
+  width:42px;
+  height:42px;
+  border-radius:14px;
+  border:1px solid var(--line);
+  background:var(--card);
+  cursor:pointer;
+  font-size:18px;
+  font-weight:900;
+}
+
+/* ✅ Akıcı slider (snap yok) */
+.p-latest__slider{
+  margin-top:12px;
+  display:flex;
+  gap:12px;
+  overflow-x:auto;
+  overflow-y:hidden;
+  padding-bottom:10px;
+
+  /* Akıcılık */
+  scroll-snap-type: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ✅ Scrollbar gizle ama kaydırma kalsın */
+.p-latest__slider{
+  -ms-overflow-style: none;  /* IE/Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+.p-latest__slider::-webkit-scrollbar{
+  display:none;              /* Chrome/Safari */
+}
+
+.p-postCard{
+  min-width:260px;
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:14px;
+  box-shadow:var(--shadow);
+}
+
+.p-postCard__top{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.p-postCard__avatar{
+  width:36px;
+  height:36px;
+  border-radius:999px;
+  display:grid;
+  place-items:center;
+  background:#ecfeff;
+  font-weight:900;
+  color:#0f766e;
+}
+
+.p-postCard__author{
+  font-weight:900;
+  font-size:13px;
+}
+
+.p-postCard__company{
+  font-size:12px;
+  color:var(--muted);
+  font-weight:700;
+}
+
+.p-postCard__title{
+  margin-top:12px;
+  font-weight:900;
+  font-size:14px;
+  line-height:1.25;
+}
+
+.p-postCard__sub{
+  margin-top:10px;
+  color:var(--muted);
+  font-weight:700;
+  font-size:12px;
+}
+
+/* Mobile optimize */
+@media (max-width:600px){
+  .p-postCard{
+    min-width:220px;
+  }
+}

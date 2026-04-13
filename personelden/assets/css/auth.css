@@ -1,0 +1,102 @@
+.p-auth{
+  padding:28px 0;
+}
+
+.p-auth__inner{
+  width:min(520px, 92%);
+  margin:0 auto;
+}
+
+.p-authCard{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:26px;
+  padding:22px;
+  box-shadow:var(--shadow);
+}
+
+.p-authTitle{
+  margin:0;
+  font-weight:950;
+  font-size:24px;
+  letter-spacing:-.5px;
+}
+
+.p-authSub{
+  margin-top:8px;
+  color:var(--muted);
+  font-weight:650;
+  line-height:1.4;
+}
+
+.p-authForm{
+  margin-top:16px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.p-field label{
+  display:block;
+  font-weight:800;
+  font-size:13px;
+  margin-bottom:8px;
+}
+
+.p-field input{
+  width:100%;
+  padding:12px 14px;
+  border-radius:16px;
+  border:1px solid var(--line);
+  outline:none;
+  font-weight:700;
+  font-size:14px;
+  background:#fff;
+}
+
+.p-field input:focus{
+  border-color:rgba(91,124,255,.65);
+  box-shadow:0 0 0 4px rgba(91,124,255,.12);
+}
+
+.p-authBtn{
+  border:none;
+  border-radius:18px;
+  padding:12px 14px;
+  font-weight:950;
+  cursor:pointer;
+  background:var(--primary);
+  color:#fff;
+}
+
+.p-authAlt{
+  margin-top:14px;
+  color:var(--muted);
+  font-weight:700;
+  font-size:13px;
+}
+
+.p-authAlt a{
+  color:var(--primary);
+  font-weight:900;
+}
+
+.p-alert{
+  margin-top:12px;
+  padding:12px 14px;
+  border-radius:16px;
+  font-weight:800;
+  font-size:13px;
+}
+
+.p-alert--err{
+  border:1px solid #fecaca;
+  background:#fef2f2;
+  color:#991b1b;
+}
+
+.p-alert--ok{
+  border:1px solid #bbf7d0;
+  background:#ecfdf5;
+  color:#065f46;
+}
